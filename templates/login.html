@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block content %}
+    <h2>登录</h2>
+    <form method="POST">
+        <div class="form-group">
+            <label>邮箱</label>
+            <input type="email" name="email" required>
+        </div>
+        <div class="form-group">
+            <label>密码</label>
+            <input type="password" name="password" required>
+        </div>
+        <button type="submit">登录</button>
+    </form>
+    <p>没有账号？<a href=" 'register') }}">点击注册</a ></p >
+{% endblock %}
